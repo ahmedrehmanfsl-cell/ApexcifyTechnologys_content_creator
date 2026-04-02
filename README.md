@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # quote_creator
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# ApexcifyTechnologys_content_creator
+>>>>>>> 1e3a09b5da7d105d5118028667b554bb6465e5be
